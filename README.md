@@ -1,5 +1,5 @@
 # Project 8: Network Traffic Analysis and Intrusion Detection Laboratory
-Cybersecurity Skill Lab, Semester III (BMS College of Engineering). Team: [Team name / members]
+Cybersecurity Skill Lab, Semester III (BMS College of Engineering). Team: [Trojan / HARISH,SOURAV,SUSHMITHA,VARUN]
 
 ## Idea
 An IDS is only as accurate as its definition of "normal". Networks change, so a baseline that is never revised drifts: attacks blend in and legitimate activity is flagged. This project builds an isolated lab that evolves on a schedule so baseline age and detection accuracy can be measured. Plaintext (HTTP, DNS) and encrypted (HTTPS, SSH) services are mixed on purpose to show what signature tools cannot see.
